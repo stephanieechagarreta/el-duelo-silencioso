@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#011B72" />
+
+  <title>Registro Confirmado | El Duelo Silencioso</title>
+  <meta name="robots" content="noindex, nofollow" />
+
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="shortcut icon" type="image/png" href="assets/favicon.png" />
+
+  <!-- Tipografía provisional (Plus Jakarta Sans + Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/main.js" defer></script>
+</head>
+
+<body class="thanks-page">
+  <!-- CONTADOR SUPERIOR -->
+  <div id="countdown-bar" class="countdown-bar" aria-label="Cuenta regresiva para el encuentro">
+    <div class="container countdown-bar__inner">
+      <span class="countdown__label">El encuentro en vivo comienza en:</span>
+      <div class="countdown__grid" id="countdown-grid">
+        <div class="countdown__unit">
+          <span class="countdown__value" id="cd-days">00</span>
+          <span class="countdown__name">Días</span>
+        </div>
+        <div class="countdown__unit">
+          <span class="countdown__value" id="cd-hours">00</span>
+          <span class="countdown__name">Horas</span>
+        </div>
+        <div class="countdown__unit">
+          <span class="countdown__value" id="cd-minutes">00</span>
+          <span class="countdown__name">Min</span>
+        </div>
+        <div class="countdown__unit">
+          <span class="countdown__value" id="cd-seconds">00</span>
+          <span class="countdown__name">Seg</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main class="thanks-hero">
+    <div class="hero__backdrop" aria-hidden="true"></div>
+    <div class="container">
+      <nav class="hero__nav" aria-label="Navegación de confirmación">
+        <a href="index.html" class="hero__brand" aria-label="Luis Antonio Yánez">
+          <img src="assets/logo-lay.png" alt="Logo Luis Antonio Yánez" class="hero__logo" />
+        </a>
+        <a href="index.html" class="hero__nav-cta">Registrar otra persona</a>
+      </nav>
+
+      <div class="thanks-grid">
+        <!-- COLUMNA IZQUIERDA: CONFIRMACIÓN + MODERADOR E INVITADO -->
+        <div class="thanks-left">
+          <span class="hero__badge">
+            <span class="hero__badge-dot" aria-hidden="true"></span>
+            REGISTRO CONFIRMADO · ENCUENTRO GRATUITO EN VIVO
+          </span>
+
+          <h1 class="thanks-title">
+            Tu lugar está <span>confirmado.</span>
+          </h1>
+
+          <p class="thanks-lead">
+            <span id="participant-name">Participante</span>, ya estás registrado en «El Duelo
+            Silencioso».
+          </p>
+
+          <p class="thanks-sub">
+            Martes 12 de enero de 2027 · 7:00 – 7:45 p. m. (Hora Venezuela). Guarda el enlace de
+            Google Meet y añade el evento a tu calendario para unirte a tiempo.
+          </p>
+
+          <div class="thanks-speakers">
+            <article class="thanks-speaker">
+              <img src="assets/luis-yanez.jpg" alt="Luis Yánez" class="thanks-speaker__avatar" />
+              <div>
+                <h2 class="thanks-speaker__name">Luis Yánez</h2>
+                <p class="thanks-speaker__role">MODERADOR DEL EVENTO</p>
+                <p class="thanks-speaker__bio">
+                  Acompañará el desarrollo de la sesión en vivo para conectar cada tema con
+                  preguntas y decisiones prácticas.
+                </p>
+              </div>
+            </article>
+
+            <article class="thanks-speaker">
+              <img src="assets/brayner-lopez.jpg" alt="Brayner López" class="thanks-speaker__avatar" />
+              <div>
+                <h2 class="thanks-speaker__name">Brayner López</h2>
+                <p class="thanks-speaker__role">INVITADO ESPECIAL</p>
+                <p class="thanks-speaker__bio">
+                  Psicólogo y presidente del Colegio de Psicólogos del Distrito Capital.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- COLUMNA DERECHA: DETALLES, ENLACE GOOGLE MEET Y CALENDARIO -->
+        <aside class="thanks-card" aria-labelledby="access-heading">
+          <h2 id="access-heading" class="thanks-card__title">Detalles y acceso al encuentro</h2>
+
+          <div class="thanks-info-box">
+            <p class="thanks-info-box__event">El Duelo Silencioso | Luis Antonio Yánez</p>
+            <ul class="thanks-info-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Martes, 12 de enero de 2027 · 7:00 – 7:45 p. m.</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                  </path>
+                </svg>
+                <span>Zona horaria: Hora de Venezuela</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  aria-hidden="true">
+                  <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                  <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                </svg>
+                <span>Información para unirse con Google Meet</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="thanks-meet-box">
+            <span class="thanks-box-label">ENLACE DE LA VIDEOLLAMADA</span>
+            <div class="thanks-copy-row">
+              <span class="thanks-meet-url" id="meet-url">https://meet.google.com/mwi-whui-yri</span>
+              <button type="button" id="copy-meet-btn" class="thanks-copy-btn">
+                Copiar enlace
+              </button>
+            </div>
+            <a href="https://meet.google.com/mwi-whui-yri" target="_blank" rel="noopener noreferrer"
+              class="thanks-join-btn">
+              <span>IR AL ENLACE DEL ENCUENTRO</span>
+              <span class="thanks-join-btn__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <div class="thanks-calendar">
+            <span class="thanks-box-label">AÑADE EL ENCUENTRO A TU CALENDARIO</span>
+            <div class="thanks-calendar__grid">
+              <a id="cal-google" href="#" target="_blank" rel="noopener noreferrer" class="thanks-cal-btn">
+                Google Calendar
+              </a>
+              <button type="button" id="cal-apple" class="thanks-cal-btn">
+                Apple Calendar
+              </button>
+              <a id="cal-outlook" href="#" target="_blank" rel="noopener noreferrer" class="thanks-cal-btn">
+                Outlook
+              </a>
+            </div>
+            <p class="thanks-card__note">
+              Guarda este enlace a la mano y agenda el recordatorio antes de comenzar la sesión en
+              vivo.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+</body>
+
+</html>
